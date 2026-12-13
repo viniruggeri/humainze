@@ -1,3 +1,15 @@
+# Humainze — Intelligent IoT + AI Platform
+
+Integrated platform built at FIAP (2TDSPR) across embedded systems, backend services and ML pipelines:
+
+- **This repo** — Java 21 / Spring Boot 3.5 backend: REST API, JWT/RBAC, JPA, Swagger/OpenAPI, Docker deployment on Azure
+- **[humainze-ai](https://github.com/viniruggeri/humainze-ai)** — Python/FastAPI ML module: Prophet forecasting, anomaly and drift detection, auto-retrain, OpenTelemetry observability
+- **[humainze-iot](https://github.com/viniruggeri/humainze-iot)** — ESP32 embedded layer and sensor integration
+
+Team: Barbara Bonome Filipus, Vinícius Ruggeri, Yasmin Pereira da Silva.
+
+---
+
 # 🚀 Humainze Backend
 <div align="center">
 
